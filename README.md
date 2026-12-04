@@ -24,6 +24,14 @@ A full-stack web application to manage personal income and expenses.
 - View expense breakdown by category
 - Search and filter transaction history
 
+Screenshots
+
+Dashboard Overview
+
+Expense Breakdown
+
+Transaction History
+
 ## Getting Started
 
 ### Prerequisites
