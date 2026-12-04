@@ -28,9 +28,15 @@ Screenshots
 
 Dashboard Overview
 
+![Expense Tracker Dashboard](screenshots/dashboard.png)
+
 Expense Breakdown
 
+![Expense Breakdown Chart](screenshots/expense-breakdown.png)
+
 Transaction History
+
+![Transaction History](screenshots/transaction-history.png)
 
 ## Getting Started
 
