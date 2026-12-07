@@ -53,7 +53,7 @@ const [summary, setSummary] = useState({
 const fetchTransactions = async () => {
     try {
         const response = await fetch(
-           "http://localhost:8080/api/transactions?page=0&size=100"
+           `${import.meta.env.VITE_API_URL}/api/transactions?page=0&size=100`
         );
 
         if (!response.ok) {
