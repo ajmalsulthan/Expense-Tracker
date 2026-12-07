@@ -72,7 +72,7 @@ const fetchTransactions = async () => {
 const fetchSummary = async () => {
     try {
         const response = await fetch(
-            "http://localhost:8080/api/transactions/statistics/summary"
+           `${import.meta.env.VITE_API_URL}/statistics/summary`
         );
 
         if (!response.ok) {
@@ -91,7 +91,7 @@ const fetchSummary = async () => {
 const fetchCategoryData = async () => {
     try {
         const response = await fetch(
-            "http://localhost:8080/api/transactions/statistics/categories"
+            `${import.meta.env.VITE_API_URL}/statistics/categories`
         );
 
         if (!response.ok) {

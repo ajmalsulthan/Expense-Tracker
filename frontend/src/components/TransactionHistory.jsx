@@ -2,7 +2,7 @@
 import { useEffect, useState, useRef } from "react";
 import "../styles/TransactionHistory.css";
 
-const API_URL = "http://localhost:8080/api/transactions";
+const API_URL = `${import.meta.env.VITE_API_URL}/api/transactions`;
 const PAGE_SIZE = 6;
 
 function TransactionHistory({onTransactionsChanged ,transactions =[]}) {
@@ -211,12 +211,12 @@ async function handleUpdate(event) {
         try{
             if(editId){
                 await axios.put(
-                    `http://localhost:8080/api/transactions/${editId}`,
+                    `${API_URL}/${editId}`,
                     formData
                 );
             }else{
                 await axios.post(
-                    "http://localhost:8080/api/transactions",
+                    API_URL,
                     formData
                 );
             }
