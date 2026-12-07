@@ -14,7 +14,10 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
 import org.springframework.web.bind.annotation.CrossOrigin;
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "https://expense-tracker-p380506at-ajmal-ce82.vercel.app"
+})
 @RestController
 @RequestMapping("/api/transactions")
 public class TransactionController{
